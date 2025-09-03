@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sobre Nosotros</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Noto Serif JP', serif;
+      background-color: #fff3f7;
+      color: #333;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .volver {
+      position: fixed;
+      top: 12px;
+      left: 12px;
+      background-color: #f8cdd1;
+      border: none;
+      border-radius: 50%;
+      width: 34px;
+      height: 34px;
+      font-size: 18px;
+      cursor: pointer;
+      text-decoration: none;
+      color: #333;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 6px rgba(0,0,0,0.2);
+      z-index: 1000;
+      transition: background-color 0.3s ease;
+    }
+
+    .volver:hover {
+      background-color: #f3a7b2;
+    }
+
+    h1 {
+      text-align: center;
+      margin-top: 60px;
+      font-size: 2.4em;
+    }
+
+    .contenedor-poemas {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 10px;
+    }
+
+    .poema {
+      background-color: #fff;
+      border: 2px solid #f9c7d5;
+      border-radius: 12px;
+      padding: 20px;
+      font-size: 1em;
+      white-space: pre-wrap;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    @media (max-width: 600px) {
+      .poema {
+        font-size: 0.95em;
+      }
+    }
+        #fondo-gif {display: block; 
+        margin: 40px auto; 
+        max-width: 100%; 
+        height: auto; } 
+
+#audio2rincipal {
+  width: 250px;
+  height: 35px;
+  margin: 20px auto;
+  display: block; 
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(6px);
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  outline: none;
+}
+#audio2 {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 50;
+}
+  </style>
+</head>
+<body>
+
+  <!-- Botón volver -->
+  <a href="paginaprincipal.html" class="volver">←</a>
+
+  <h1>📜 Hanami Market</h1>
+
+  <div class="contenedor-poemas">
+    <div class="poema">
+🏮 Sobre Nosotros
+En [Nombre de tu tienda] creemos que Japón no es solo un país, sino una experiencia única que combina tradición milenaria, innovación constante y un estilo de vida lleno de armonía. Nacimos con la idea de acercar esa esencia a tu vida cotidiana, ofreciéndote productos auténticos que van desde lo gastronómico hasta lo cultural, para que disfrutes de un pedacito de Japón sin salir de casa.
+    </div>
+    <div class="poema">
+🌸 Nuestra misión
+Nuestra misión es conectar culturas a través de los detalles. Queremos que cada snack, cada objeto y cada experiencia que encuentres con nosotros sea una invitación a descubrir Japón de una manera auténtica, cuidando siempre la calidad, la originalidad y el cariño con el que seleccionamos cada producto.   
+🎌 Nuestra visión
+Soñamos con ser la tienda referente de productos japoneses en Perú y Latinoamérica, reconocidos no solo por la variedad y autenticidad de lo que ofrecemos, sino también por el valor cultural que transmitimos. Buscamos ser ese puente entre dos mundos: el encanto del Japón tradicional y la modernidad del Japón actual, adaptados a tu día a día.
+</div>
+    <div class="poema">
+💮 Nuestros valores
+Autenticidad: Cada producto cuenta una historia y queremos compartirla contigo.
+
+Pasión por la cultura japonesa: No solo vendemos artículos, compartimos un estilo de vida.
+
+Cercanía: Creemos en la importancia de conectar con cada cliente, ofreciendo atención personalizada y calidez en cada detalle.
+
+Innovación y tradición: Nos inspira lo moderno sin olvidar las raíces que hacen único a Japón.
+
+Confianza: Trabajamos con compromiso y transparencia para que cada compra sea una experiencia segura y satisfactoria.    </div>
+    <div class="poema">
+
+📩 Contáctanos
+
+En [Nombre de tu tienda] queremos estar siempre cerca de ti. Si tienes preguntas sobre nuestros productos, tu pedido o simplemente deseas recomendarnos algo, estaremos encantados de escucharte.
+
+📍 Dirección
+
+Av. [Nombre de la avenida] N° [XXX], [Distrito], Lima – Perú
+
+📞 Teléfono / WhatsApp
+
++51 9XX XXX XXX
+
+📧 Correo electrónico
+
+contacto@[nombredetutienda].com
+
+🕒 Horarios de atención
+
+Lunes a Sábado: 10:00 a. m. – 8:00 p. m.
+Domingos y feriados: 11:00 a. m. – 6:00 p. m.
+
+🌐 Redes sociales
+
+Facebook: [@NombreDeTuTienda]
+
+Instagram: [@NombreDeTuTienda]
+
+TikTok: [@NombreDeTuTienda]
+
+✨ Escríbenos y te responderemos lo más pronto posible. ¡Será un placer ayudarte!    </div>
+  </div>
+
+    <img src="assets/img/tu.gif" id="fondo-gif"  /> 
+
+    <audio id="audio2" controls loop>
+  <source src="assets/audio/cancion2.mp3" type="audio/mp3" />
+  Tu navegador no soporta audio.
+</audio>
+
+</body>
+</html>

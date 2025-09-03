@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hanami Market</title>
+  <link rel="stylesheet" href="css/estilos.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP&display=swap" rel="stylesheet"/>
+  <style>
+/* 🎌 Fondo GIF como imagen de fondo */
+#fondo-gif {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -10; /* Detrás de todo */
+}
+
+/* 🌸 Ajuste general del body */
+body.pagina-principal {
+  margin: 0;
+  padding: 0;
+  font-family: 'Noto Serif JP', serif;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 🌸 Contenedor del contenido */
+.contenedor-principal {
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 40px 30px;
+  border-radius: 20px;
+  max-width: 700px;
+  width: 90%;
+  backdrop-filter: blur(4px);
+  z-index: 10;
+  position: relative;
+}
+
+/* Título y texto */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #ffeef2;
+}
+
+.descripcion {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  color: #fff;
+}
+
+/* Secciones */
+.opciones {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.opcion h2 {
+  font-size: 1.5rem;
+  color: #ffd5e5;
+  margin-bottom: 5px;
+}
+
+.opcion p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+/* Botones elegantes */
+button {
+  background: transparent;
+  color: white;
+  border: 1.5px solid white;
+  border-radius: 20px;
+  padding: 10px 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: white;
+  color: #333;}
+  
+  </style>
+
+</head>
+<body class="pagina-principal">
+
+
+
+  <!-- 🌸 Fondo GIF -->
+  <img src="assets/img/hola.gif" id="fondo-gif"  />
+
+  <!-- 🌸 Contenido principal -->
+  <div class="contenedor-principal">
+    <h1>🌸 BIENVENIDOS 🌸</h1>
+    <p class="descripcion">Acercamos la esencia de Japón a tu vida, con productos que cuentan historias de tradición, belleza y armonía.</p>
+
+    <div class="opciones">
+      <div class="opcion">
+        <h2>Productos</h2>
+        <p></p>
+        <button onclick="location.href='galeria.html'">Ver Galería</button>
+      </div>
+      <div class="opcion">
+        <h2>Presentacion</h2>
+        <p>Contactos y sobre nosotros.</p>
+        <button onclick="location.href='poemas.html'">Mas informacion</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
